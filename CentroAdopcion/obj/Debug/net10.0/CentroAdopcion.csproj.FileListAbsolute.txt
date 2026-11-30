@@ -1,0 +1,14 @@
+C:\Users\agust\CentroAdopcion\bin\Debug\net10.0\CentroAdopcion.exe
+C:\Users\agust\CentroAdopcion\bin\Debug\net10.0\CentroAdopcion.deps.json
+C:\Users\agust\CentroAdopcion\bin\Debug\net10.0\CentroAdopcion.runtimeconfig.json
+C:\Users\agust\CentroAdopcion\bin\Debug\net10.0\CentroAdopcion.dll
+C:\Users\agust\CentroAdopcion\bin\Debug\net10.0\CentroAdopcion.pdb
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\CentroAdopcion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\CentroAdopcion.AssemblyInfoInputs.cache
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\CentroAdopcion.AssemblyInfo.cs
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\CentroAdopcion.csproj.CoreCompileInputs.cache
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\CentroAdopcion.dll
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\refint\CentroAdopcion.dll
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\CentroAdopcion.pdb
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\CentroAdopcion.genruntimeconfig.cache
+C:\Users\agust\CentroAdopcion\obj\Debug\net10.0\ref\CentroAdopcion.dll
